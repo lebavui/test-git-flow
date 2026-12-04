@@ -1,2 +1,3 @@
 Hello! There is a conflict?
 Main update
+New update test2
